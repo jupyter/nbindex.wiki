@@ -1,3 +1,7 @@
-[ ] - check notebooks for images  
+[x] - check notebooks for images  
+[ ] - check notebooks for video
+[ ] - initial plan is to just omit images, video to save storage space
 
-[ ] - initial plan is to just omit images
+[ ] - update workflow instructions for creating index and mapping before adding documents, tips/explanations for mapping decisions made in first draft
+ 
+[ ] - flask wrappers for REST API 
